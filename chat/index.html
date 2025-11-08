@@ -1,0 +1,59 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatzzaria</title>
+    <link rel="icon" href="../assets/img/logotipo.svg">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header id="cabecalho" class="container">
+        <img src="../assets/img/logotipo.svg" alt="">
+    </header>
+
+    <main id="ConteudoPrincipal" class="container">
+
+        <form>
+
+            <div id="DivConversa">
+
+            </div>
+
+            <footer id="FooterPergunta">
+                <button type="button">
+                    <img src="../assets/img/microfone.svg" alt="">
+                </button>
+
+
+                <textarea name="" id="Pergunta" placeholder="Faça uma pergunta"></textarea>
+
+                <button type="submit">
+                    <img src="../assets/img/enviar.svg" alt="">
+                </button>
+
+            </footer>
+
+        </form>
+
+        <div id="DivResultadosOCR" style="margin-top: 20px; text-align: center; display: none;">
+
+        </div>
+
+        <div style="display: flex; gap: 20px; margin-top: 15px; justify-content: center;">
+            <input type="file" id="Imagem" accept="Imagem/*">
+            <button id="BtnOCR" type="button"> Ler Imagem</button>
+        </div>
+
+    </main>
+
+</body>
+<script src="./script.js"></script>
+
+</html>
+
